@@ -1,6 +1,6 @@
 {
- "version": "c978a6e37d38545e",
- "generatedAt": "2026-12-04T05:59:34.935Z",
+ "version": "7a0b9d032ff17547",
+ "generatedAt": "2026-12-05T14:25:48.902Z",
  "benchmarks": [
   {
    "id": "arena-webdev",
@@ -1935,7 +1935,7 @@
    "benchmark": "arena-agent",
    "value": 0.17,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.03
   },
   {
@@ -2061,9 +2061,9 @@
   {
    "model": "claude-fable-5-1",
    "benchmark": "arena-webdev",
-   "value": 1742.16,
+   "value": 1742.03,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 7.36
   },
   {
@@ -2079,7 +2079,7 @@
    "benchmark": "arena-agent",
    "value": 0.33,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.04
   },
   {
@@ -2189,10 +2189,10 @@
   {
    "model": "claude-fable-5-2",
    "benchmark": "arena-webdev",
-   "value": 1816.2,
+   "value": 1817.94,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 13.86
+   "asOf": "2026-12-04",
+   "ci": 13.74
   },
   {
    "model": "claude-fable-5-2",
@@ -2207,7 +2207,7 @@
    "benchmark": "arena-agent",
    "value": 0.08,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -2333,10 +2333,10 @@
   {
    "model": "claude-fable-5",
    "benchmark": "arena-webdev",
-   "value": 1625.32,
+   "value": 1624.91,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5.98
+   "asOf": "2026-12-04",
+   "ci": 5.99
   },
   {
    "model": "claude-fable-5",
@@ -2685,10 +2685,10 @@
   {
    "model": "claude-haiku-4-5",
    "benchmark": "arena-webdev",
-   "value": 1330.19,
+   "value": 1329.93,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5
+   "asOf": "2026-12-04",
+   "ci": 5.02
   },
   {
    "model": "claude-haiku-4-5",
@@ -2703,7 +2703,7 @@
    "benchmark": "swe-bench-pro",
    "value": 39.45,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.55
   },
   {
@@ -2719,7 +2719,7 @@
    "benchmark": "arena-agent",
    "value": 0,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -2821,10 +2821,10 @@
   {
    "model": "claude-haiku-5-5",
    "benchmark": "arena-webdev",
-   "value": 1593.55,
+   "value": 1593.41,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 7.32
+   "asOf": "2026-12-04",
+   "ci": 7.3
   },
   {
    "model": "claude-haiku-5-5",
@@ -2941,10 +2941,10 @@
   {
    "model": "claude-opus-4-1",
    "benchmark": "arena-webdev",
-   "value": 1390.6,
+   "value": 1390.49,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 10.78
+   "asOf": "2026-12-04",
+   "ci": 10.79
   },
   {
    "model": "claude-opus-4-1",
@@ -3077,10 +3077,10 @@
   {
    "model": "claude-opus-4-5",
    "benchmark": "arena-webdev",
-   "value": 1493.78,
+   "value": 1493.49,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.35
+   "asOf": "2026-12-04",
+   "ci": 8.36
   },
   {
    "model": "claude-opus-4-5",
@@ -3103,7 +3103,7 @@
    "benchmark": "swe-bench-pro",
    "value": 45.89,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.6
   },
   {
@@ -3237,10 +3237,10 @@
   {
    "model": "claude-opus-4-6",
    "benchmark": "arena-webdev",
-   "value": 1546.56,
+   "value": 1546.53,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5.52
+   "asOf": "2026-12-04",
+   "ci": 5.53
   },
   {
    "model": "claude-opus-4-6",
@@ -3263,7 +3263,7 @@
    "benchmark": "swe-bench-pro",
    "value": 51.9,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.61
   },
   {
@@ -3404,9 +3404,9 @@
   {
    "model": "claude-opus-4-7",
    "benchmark": "arena-webdev",
-   "value": 1557.41,
+   "value": 1557.46,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 5.8
   },
   {
@@ -3548,9 +3548,9 @@
   {
    "model": "claude-opus-4-8",
    "benchmark": "arena-webdev",
-   "value": 1555.27,
+   "value": 1555.33,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 5.81
   },
   {
@@ -3702,7 +3702,7 @@
    "benchmark": "arena-agent",
    "value": 0.25,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.03
   },
   {
@@ -3820,10 +3820,10 @@
   {
    "model": "claude-opus-5-5",
    "benchmark": "arena-webdev",
-   "value": 1817.37,
+   "value": 1817.94,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 10.22
+   "asOf": "2026-12-04",
+   "ci": 10.16
   },
   {
    "model": "claude-opus-5-5",
@@ -3838,7 +3838,7 @@
    "benchmark": "arena-agent",
    "value": 0.08,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -3964,10 +3964,10 @@
   {
    "model": "claude-opus-5",
    "benchmark": "arena-webdev",
-   "value": 1691.71,
+   "value": 1691.59,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 6.1
+   "asOf": "2026-12-04",
+   "ci": 6.11
   },
   {
    "model": "claude-opus-5",
@@ -4452,10 +4452,10 @@
   {
    "model": "claude-sonnet-4-5",
    "benchmark": "arena-webdev",
-   "value": 1394.02,
+   "value": 1393.83,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 7.79
+   "asOf": "2026-12-04",
+   "ci": 7.8
   },
   {
    "model": "claude-sonnet-4-5",
@@ -4470,7 +4470,7 @@
    "benchmark": "swe-bench-pro",
    "value": 43.6,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.6
   },
   {
@@ -4596,10 +4596,10 @@
   {
    "model": "claude-sonnet-4-6",
    "benchmark": "arena-webdev",
-   "value": 1522.09,
+   "value": 1522.19,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5.2
+   "asOf": "2026-12-04",
+   "ci": 5.21
   },
   {
    "model": "claude-sonnet-4-6",
@@ -4750,7 +4750,7 @@
    "benchmark": "swe-bench-pro",
    "value": 42.7,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.59
   },
   {
@@ -4766,7 +4766,7 @@
    "benchmark": "arena-agent",
    "value": 0.18,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.04
   },
   {
@@ -4876,10 +4876,10 @@
   {
    "model": "claude-sonnet-5-5",
    "benchmark": "arena-webdev",
-   "value": 1771.47,
+   "value": 1772.23,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.76
+   "asOf": "2026-12-04",
+   "ci": 8.72
   },
   {
    "model": "claude-sonnet-5-5",
@@ -4894,7 +4894,7 @@
    "benchmark": "arena-agent",
    "value": 0.01,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -5020,10 +5020,10 @@
   {
    "model": "claude-sonnet-5",
    "benchmark": "arena-webdev",
-   "value": 1539.82,
+   "value": 1539.74,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5.81
+   "asOf": "2026-12-04",
+   "ci": 5.82
   },
   {
    "model": "claude-sonnet-5",
@@ -5340,10 +5340,10 @@
   {
    "model": "deepseek-v3-2",
    "benchmark": "arena-webdev",
-   "value": 1362.64,
+   "value": 1362.44,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 9.14
+   "asOf": "2026-12-04",
+   "ci": 9.16
   },
   {
    "model": "deepseek-v3-2",
@@ -5462,7 +5462,7 @@
    "benchmark": "arena-agent",
    "value": 0,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -5572,10 +5572,10 @@
   {
    "model": "deepseek-v4-1-flash",
    "benchmark": "arena-webdev",
-   "value": 1660.24,
+   "value": 1660.37,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5.96
+   "asOf": "2026-12-04",
+   "ci": 5.97
   },
   {
    "model": "deepseek-v4-1-flash",
@@ -5684,10 +5684,10 @@
   {
    "model": "deepseek-v4-flash",
    "benchmark": "arena-webdev",
-   "value": 1582.11,
+   "value": 1582.13,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 9.42
+   "asOf": "2026-12-04",
+   "ci": 9.43
   },
   {
    "model": "deepseek-v4-flash",
@@ -6300,10 +6300,10 @@
   {
    "model": "gemini-2-5-pro",
    "benchmark": "arena-webdev",
-   "value": 1226.99,
+   "value": 1226.68,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 15.87
+   "asOf": "2026-12-04",
+   "ci": 15.88
   },
   {
    "model": "gemini-2-5-pro",
@@ -6350,7 +6350,7 @@
    "benchmark": "arena-agent",
    "value": -0.06,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -6476,10 +6476,10 @@
   {
    "model": "gemini-3-1-pro",
    "benchmark": "arena-webdev",
-   "value": 1446.47,
+   "value": 1446.67,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5.11
+   "asOf": "2026-12-04",
+   "ci": 5.12
   },
   {
    "model": "gemini-3-1-pro",
@@ -6494,7 +6494,7 @@
    "benchmark": "swe-bench-pro",
    "value": 46.1,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.6
   },
   {
@@ -6627,9 +6627,9 @@
   {
    "model": "gemini-3-5-flash",
    "benchmark": "arena-webdev",
-   "value": 1499.81,
+   "value": 1499.72,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 7.32
   },
   {
@@ -6763,10 +6763,10 @@
   {
    "model": "gemini-3-6-flash",
    "benchmark": "arena-webdev",
-   "value": 1537.86,
+   "value": 1537.8,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 7.58
+   "asOf": "2026-12-04",
+   "ci": 7.59
   },
   {
    "model": "gemini-3-6-flash",
@@ -6781,7 +6781,7 @@
    "benchmark": "arena-agent",
    "value": -0.04,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -6899,10 +6899,10 @@
   {
    "model": "gemini-3-7-flash",
    "benchmark": "arena-webdev",
-   "value": 1588.35,
+   "value": 1588.51,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 6.46
+   "asOf": "2026-12-04",
+   "ci": 6.47
   },
   {
    "model": "gemini-3-7-flash",
@@ -6917,7 +6917,7 @@
    "benchmark": "arena-agent",
    "value": 0.02,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -7035,9 +7035,9 @@
   {
    "model": "gemini-3-8-flash",
    "benchmark": "arena-webdev",
-   "value": 1583.28,
+   "value": 1584.12,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 6.2
   },
   {
@@ -7171,10 +7171,10 @@
   {
    "model": "gemini-3-flash",
    "benchmark": "arena-webdev",
-   "value": 1440.58,
+   "value": 1440.25,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.67
+   "asOf": "2026-12-04",
+   "ci": 8.68
   },
   {
    "model": "gemini-3-flash",
@@ -7197,7 +7197,7 @@
    "benchmark": "swe-bench-pro",
    "value": 34.63,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.55
   },
   {
@@ -7331,10 +7331,10 @@
   {
    "model": "gemini-3-pro",
    "benchmark": "arena-webdev",
-   "value": 1441.43,
+   "value": 1441.24,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.51
+   "asOf": "2026-12-04",
+   "ci": 8.52
   },
   {
    "model": "gemini-3-pro",
@@ -7357,7 +7357,7 @@
    "benchmark": "swe-bench-pro",
    "value": 43.3,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.6
   },
   {
@@ -7380,7 +7380,7 @@
    "benchmark": "arena-agent",
    "value": 0.13,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -7482,10 +7482,10 @@
   {
    "model": "gemini-4-argon",
    "benchmark": "arena-webdev",
-   "value": 1681.77,
+   "value": 1680.77,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.4
+   "asOf": "2026-12-04",
+   "ci": 8.36
   },
   {
    "model": "gemini-4-argon",
@@ -7500,7 +7500,7 @@
    "benchmark": "arena-agent",
    "value": 0.2,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -7602,10 +7602,10 @@
   {
    "model": "gemini-4-carbon",
    "benchmark": "arena-webdev",
-   "value": 1759.73,
+   "value": 1759.24,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 11.6
+   "asOf": "2026-12-04",
+   "ci": 11.18
   },
   {
    "model": "gemini-4-carbon",
@@ -7620,7 +7620,7 @@
    "benchmark": "arena-agent",
    "value": 0.16,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -7722,10 +7722,10 @@
   {
    "model": "gemini-4-hydrogen",
    "benchmark": "arena-webdev",
-   "value": 1700.27,
+   "value": 1700.69,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 11.31
+   "asOf": "2026-12-04",
+   "ci": 11.22
   },
   {
    "model": "gemini-4-hydrogen",
@@ -7740,7 +7740,7 @@
    "benchmark": "arena-agent",
    "value": 0.21,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -7842,10 +7842,10 @@
   {
    "model": "gemini-4-neon",
    "benchmark": "arena-webdev",
-   "value": 1757.24,
+   "value": 1758.57,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 11.13
+   "asOf": "2026-12-04",
+   "ci": 11.03
   },
   {
    "model": "gemini-4-neon",
@@ -8066,10 +8066,10 @@
   {
    "model": "glm-4-6",
    "benchmark": "arena-webdev",
-   "value": 1342.23,
+   "value": 1341.99,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 10.87
+   "asOf": "2026-12-04",
+   "ci": 10.88
   },
   {
    "model": "glm-4-6",
@@ -8084,7 +8084,7 @@
    "benchmark": "swe-bench-pro",
    "value": 9.67,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 2.15
   },
   {
@@ -8300,7 +8300,7 @@
    "benchmark": "arena-agent",
    "value": -0.05,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -8410,10 +8410,10 @@
   {
    "model": "glm-5-3-flash",
    "benchmark": "arena-webdev",
-   "value": 1612.59,
+   "value": 1612.54,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5.93
+   "asOf": "2026-12-04",
+   "ci": 5.92
   },
   {
    "model": "glm-5-3-flash",
@@ -8770,10 +8770,10 @@
   {
    "model": "gpt-5-1-codex",
    "benchmark": "arena-webdev",
-   "value": 1338.23,
+   "value": 1338.26,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 11.64
+   "asOf": "2026-12-04",
+   "ci": 11.65
   },
   {
    "model": "gpt-5-1-codex",
@@ -8906,10 +8906,10 @@
   {
    "model": "gpt-5-1",
    "benchmark": "arena-webdev",
-   "value": 1397.42,
+   "value": 1397.24,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 11.59
+   "asOf": "2026-12-04",
+   "ci": 11.61
   },
   {
    "model": "gpt-5-1",
@@ -8930,17 +8930,17 @@
   {
    "model": "gpt-5-2-codex",
    "benchmark": "arena-webdev",
-   "value": 1338.91,
+   "value": 1338.95,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.99
+   "asOf": "2026-12-04",
+   "ci": 9
   },
   {
    "model": "gpt-5-2-codex",
    "benchmark": "swe-bench-pro",
    "value": 41.04,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.57
   },
   {
@@ -8948,7 +8948,7 @@
    "benchmark": "swe-bench-pro",
    "value": 41.78,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.49
   },
   {
@@ -9074,10 +9074,10 @@
   {
    "model": "gpt-5-2",
    "benchmark": "arena-webdev",
-   "value": 1419.25,
+   "value": 1419.04,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 22.68
+   "asOf": "2026-12-04",
+   "ci": 22.69
   },
   {
    "model": "gpt-5-2",
@@ -9092,7 +9092,7 @@
    "benchmark": "swe-bench-pro",
    "value": 29.94,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 2.15
   },
   {
@@ -9108,7 +9108,7 @@
    "benchmark": "arena-agent",
    "value": -0.01,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -9234,9 +9234,9 @@
   {
    "model": "gpt-5-4",
    "benchmark": "arena-webdev",
-   "value": 1461.73,
+   "value": 1461.63,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 18.94
   },
   {
@@ -9252,7 +9252,7 @@
    "benchmark": "swe-bench-pro",
    "value": 59.1,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.56
   },
   {
@@ -9267,7 +9267,7 @@
    "benchmark": "arena-agent",
    "value": -0.01,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -9393,10 +9393,10 @@
   {
    "model": "gpt-5-5",
    "benchmark": "arena-webdev",
-   "value": 1512.32,
+   "value": 1512.36,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 6.01
+   "asOf": "2026-12-04",
+   "ci": 6.02
   },
   {
    "model": "gpt-5-5",
@@ -9418,7 +9418,7 @@
    "benchmark": "arena-agent",
    "value": 0.04,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -9544,10 +9544,10 @@
   {
    "model": "gpt-5-6-sol",
    "benchmark": "arena-webdev",
-   "value": 1615.62,
+   "value": 1615.79,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 5.72
+   "asOf": "2026-12-04",
+   "ci": 5.73
   },
   {
    "model": "gpt-5-6-sol",
@@ -9562,7 +9562,7 @@
    "benchmark": "arena-agent",
    "value": -0.04,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -9680,10 +9680,10 @@
   {
    "model": "gpt-5-6-terra",
    "benchmark": "arena-webdev",
-   "value": 1520.55,
+   "value": 1520.43,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 6.09
+   "asOf": "2026-12-04",
+   "ci": 6.1
   },
   {
    "model": "gpt-5-6-terra",
@@ -9816,9 +9816,9 @@
   {
    "model": "gpt-5",
    "benchmark": "arena-webdev",
-   "value": 1417.69,
+   "value": 1417.44,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 15.59
   },
   {
@@ -9850,7 +9850,7 @@
    "benchmark": "arena-agent",
    "value": 0.14,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -9970,8 +9970,8 @@
    "benchmark": "arena-webdev",
    "value": 1747.02,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.73
+   "asOf": "2026-12-04",
+   "ci": 8.68
   },
   {
    "model": "gpt-6-1-sol",
@@ -9986,7 +9986,7 @@
    "benchmark": "arena-agent",
    "value": 0.13,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -10096,10 +10096,10 @@
   {
    "model": "gpt-6-1-terra",
    "benchmark": "arena-webdev",
-   "value": 1690.06,
+   "value": 1690.5,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.87
+   "asOf": "2026-12-04",
+   "ci": 8.85
   },
   {
    "model": "gpt-6-1-terra",
@@ -10114,7 +10114,7 @@
    "benchmark": "arena-agent",
    "value": 0.14,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.03
   },
   {
@@ -10224,10 +10224,10 @@
   {
    "model": "gpt-6-2-astra",
    "benchmark": "arena-webdev",
-   "value": 1769.76,
+   "value": 1771.28,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 12.54
+   "asOf": "2026-12-04",
+   "ci": 12.24
   },
   {
    "model": "gpt-6-2-astra",
@@ -10240,9 +10240,9 @@
   {
    "model": "gpt-6-2-sol",
    "benchmark": "arena-agent",
-   "value": 0.12,
+   "value": 0.11,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.04
   },
   {
@@ -10352,10 +10352,10 @@
   {
    "model": "gpt-6-2-sol",
    "benchmark": "arena-webdev",
-   "value": 1750.77,
+   "value": 1752.34,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 12.19
+   "asOf": "2026-12-04",
+   "ci": 12.04
   },
   {
    "model": "gpt-6-2-sol",
@@ -10370,7 +10370,7 @@
    "benchmark": "arena-agent",
    "value": 0.18,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.03
   },
   {
@@ -10496,10 +10496,10 @@
   {
    "model": "gpt-6-astra",
    "benchmark": "arena-webdev",
-   "value": 1763.32,
+   "value": 1763.23,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 7.83
+   "asOf": "2026-12-04",
+   "ci": 7.8
   },
   {
    "model": "gpt-6-astra",
@@ -10514,7 +10514,7 @@
    "benchmark": "arena-agent",
    "value": 0.08,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -10632,10 +10632,10 @@
   {
    "model": "gpt-6-sol",
    "benchmark": "arena-webdev",
-   "value": 1672.92,
+   "value": 1673.98,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 7.54
+   "asOf": "2026-12-04",
+   "ci": 7.52
   },
   {
    "model": "gpt-6-sol",
@@ -10824,9 +10824,9 @@
   {
    "model": "kimi-k2-5",
    "benchmark": "arena-webdev",
-   "value": 1436.6,
+   "value": 1436.54,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 5.27
   },
   {
@@ -10960,9 +10960,9 @@
   {
    "model": "kimi-k2-6",
    "benchmark": "arena-webdev",
-   "value": 1509.22,
+   "value": 1509.03,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 7.29
   },
   {
@@ -11098,7 +11098,7 @@
    "benchmark": "arena-agent",
    "value": 0.05,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -11202,8 +11202,8 @@
    "benchmark": "arena-webdev",
    "value": 1680.72,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.49
+   "asOf": "2026-12-04",
+   "ci": 8.47
   },
   {
    "model": "kimi-k3-1-pro",
@@ -11216,9 +11216,9 @@
   {
    "model": "kimi-k3",
    "benchmark": "arena-agent",
-   "value": -0.01,
+   "value": 0,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -11320,9 +11320,9 @@
   {
    "model": "kimi-k3",
    "benchmark": "arena-webdev",
-   "value": 1659.77,
+   "value": 1659.67,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 5.52
   },
   {
@@ -11378,7 +11378,7 @@
    "benchmark": "arena-agent",
    "value": -0.13,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -11480,9 +11480,9 @@
   {
    "model": "mimo-v2-5-pro",
    "benchmark": "arena-webdev",
-   "value": 1479.11,
+   "value": 1479.2,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 5.26
   },
   {
@@ -11506,7 +11506,7 @@
    "benchmark": "arena-agent",
    "value": 0,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -11616,10 +11616,10 @@
   {
    "model": "mimo-v2-6-pro",
    "benchmark": "arena-webdev",
-   "value": 1623.9,
+   "value": 1624.38,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 7.01
+   "asOf": "2026-12-04",
+   "ci": 6.99
   },
   {
    "model": "mimo-v2-6-pro",
@@ -11728,10 +11728,10 @@
   {
    "model": "mimo-v2-pro",
    "benchmark": "arena-webdev",
-   "value": 1434.76,
+   "value": 1434.69,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.21
+   "asOf": "2026-12-04",
+   "ci": 8.22
   },
   {
    "model": "mimo-v2-pro",
@@ -11754,7 +11754,7 @@
    "benchmark": "arena-agent",
    "value": -0.12,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -11872,10 +11872,10 @@
   {
    "model": "muse-spark-1-1",
    "benchmark": "arena-webdev",
-   "value": 1541.6,
+   "value": 1541.61,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 7.69
+   "asOf": "2026-12-04",
+   "ci": 7.7
   },
   {
    "model": "muse-spark-1-1",
@@ -11890,7 +11890,7 @@
    "benchmark": "arena-agent",
    "value": -0.12,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -12000,10 +12000,10 @@
   {
    "model": "muse-spark-1-2",
    "benchmark": "arena-webdev",
-   "value": 1533.48,
+   "value": 1533.43,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 13.82
+   "asOf": "2026-12-04",
+   "ci": 13.85
   },
   {
    "model": "muse-spark-1-2",
@@ -12018,7 +12018,7 @@
    "benchmark": "arena-agent",
    "value": 0.01,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -12136,9 +12136,9 @@
   {
    "model": "muse-spark-1-3",
    "benchmark": "arena-webdev",
-   "value": 1651.3,
+   "value": 1651.16,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 6.49
   },
   {
@@ -12274,7 +12274,7 @@
    "benchmark": "swe-bench-pro",
    "value": 55,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.6
   },
   {
@@ -12290,23 +12290,23 @@
    "benchmark": "arena-agent",
    "value": 0.1,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
    "model": "muse-wonder-full",
    "benchmark": "arena-webdev",
-   "value": 1724.84,
+   "value": 1723.51,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 14.52
+   "asOf": "2026-12-04",
+   "ci": 14.53
   },
   {
    "model": "muse-wonder",
    "benchmark": "arena-agent",
    "value": 0,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -12408,10 +12408,10 @@
   {
    "model": "muse-wonder",
    "benchmark": "arena-webdev",
-   "value": 1643.89,
+   "value": 1644.49,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 8.07
+   "asOf": "2026-12-04",
+   "ci": 8.03
   },
   {
    "model": "muse-wonder",
@@ -12728,10 +12728,10 @@
   {
    "model": "qwen3-6",
    "benchmark": "arena-webdev",
-   "value": 1481.31,
+   "value": 1481.71,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 12.57
+   "asOf": "2026-12-04",
+   "ci": 12.58
   },
   {
    "model": "qwen3-6",
@@ -12744,9 +12744,9 @@
   {
    "model": "qwen3-7",
    "benchmark": "arena-agent",
-   "value": -0.1,
+   "value": -0.11,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
@@ -12850,7 +12850,7 @@
    "benchmark": "arena-webdev",
    "value": 1515.73,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "ci": 7.42
   },
   {
@@ -12866,7 +12866,7 @@
    "benchmark": "arena-agent",
    "value": -0.01,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.01
   },
   {
@@ -12984,10 +12984,10 @@
   {
    "model": "qwen3-8",
    "benchmark": "arena-webdev",
-   "value": 1670.59,
+   "value": 1670.51,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 12.15
+   "asOf": "2026-12-04",
+   "ci": 12.14
   },
   {
    "model": "qwen3-8",
@@ -13002,7 +13002,7 @@
    "benchmark": "swe-bench-pro",
    "value": 38.7,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "ci": 3.55
   },
   {
@@ -13130,16 +13130,16 @@
    "benchmark": "arena-agent",
    "value": 0.07,
    "source": "lmarena-ai/leaderboard-dataset (agent/overall)",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "ci": 0.02
   },
   {
    "model": "qwen4",
    "benchmark": "arena-webdev",
-   "value": 1750.14,
+   "value": 1748.87,
    "source": "lmarena-ai/leaderboard-dataset (webdev/overall)",
-   "asOf": "2026-12-02",
-   "ci": 14.9
+   "asOf": "2026-12-04",
+   "ci": 14.68
   },
   {
    "model": "reve-2-0",
@@ -13309,20 +13309,20 @@
   {
    "id": "arena",
    "ok": true,
-   "rows": 5997,
-   "fetchedAt": "2026-12-04T05:59:34.935Z"
+   "rows": 6000,
+   "fetchedAt": "2026-12-05T14:25:48.902Z"
   },
   {
    "id": "seal",
    "ok": true,
    "rows": 24,
-   "fetchedAt": "2026-12-04T05:59:34.935Z"
+   "fetchedAt": "2026-12-05T14:25:48.902Z"
   },
   {
    "id": "codesota",
    "ok": false,
    "rows": 0,
-   "fetchedAt": "2026-12-04T05:59:34.935Z"
+   "fetchedAt": "2026-12-05T14:25:48.902Z"
   }
  ]
 }
