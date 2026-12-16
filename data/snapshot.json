@@ -1,6 +1,6 @@
 {
- "version": "db131e9271f5c1cd",
- "generatedAt": "2026-12-14T22:46:21.692Z",
+ "version": "12a0b920fa5b958a",
+ "generatedAt": "2026-12-16T01:16:33.440Z",
  "benchmarks": [
   {
    "id": "arena-webdev",
@@ -2707,7 +2707,7 @@
    "benchmark": "swe-bench-pro",
    "value": 39.45,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.55
   },
   {
@@ -3107,7 +3107,7 @@
    "benchmark": "swe-bench-pro",
    "value": 45.89,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.6
   },
   {
@@ -3267,7 +3267,7 @@
    "benchmark": "swe-bench-pro",
    "value": 51.9,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.61
   },
   {
@@ -4474,7 +4474,7 @@
    "benchmark": "swe-bench-pro",
    "value": 43.6,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.6
   },
   {
@@ -4754,7 +4754,7 @@
    "benchmark": "swe-bench-pro",
    "value": 42.7,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.59
   },
   {
@@ -6498,7 +6498,7 @@
    "benchmark": "swe-bench-pro",
    "value": 46.1,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.6
   },
   {
@@ -7201,7 +7201,7 @@
    "benchmark": "swe-bench-pro",
    "value": 34.63,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.55
   },
   {
@@ -7361,7 +7361,7 @@
    "benchmark": "swe-bench-pro",
    "value": 43.3,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.6
   },
   {
@@ -8096,7 +8096,7 @@
    "benchmark": "swe-bench-pro",
    "value": 9.67,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 2.15
   },
   {
@@ -8952,7 +8952,7 @@
    "benchmark": "swe-bench-pro",
    "value": 41.04,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.57
   },
   {
@@ -8960,7 +8960,7 @@
    "benchmark": "swe-bench-pro",
    "value": 41.78,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.49
   },
   {
@@ -9104,7 +9104,7 @@
    "benchmark": "swe-bench-pro",
    "value": 29.94,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 2.15
   },
   {
@@ -9264,7 +9264,7 @@
    "benchmark": "swe-bench-pro",
    "value": 59.1,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.56
   },
   {
@@ -12158,7 +12158,7 @@
    "benchmark": "swe-bench-pro",
    "value": 55,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.6
   },
   {
@@ -12870,7 +12870,7 @@
    "benchmark": "swe-bench-pro",
    "value": 38.7,
    "source": "https://scale.com/leaderboard/swe_bench_pro_public",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "ci": 3.55
   },
   {
@@ -13178,19 +13178,19 @@
    "id": "arena",
    "ok": true,
    "rows": 6003,
-   "fetchedAt": "2026-12-14T22:46:21.692Z"
+   "fetchedAt": "2026-12-16T01:16:33.440Z"
   },
   {
    "id": "seal",
    "ok": true,
    "rows": 24,
-   "fetchedAt": "2026-12-14T22:46:21.692Z"
+   "fetchedAt": "2026-12-16T01:16:33.440Z"
   },
   {
    "id": "codesota",
    "ok": false,
    "rows": 0,
-   "fetchedAt": "2026-12-14T22:46:21.692Z"
+   "fetchedAt": "2026-12-16T01:16:33.440Z"
   }
  ]
 }
