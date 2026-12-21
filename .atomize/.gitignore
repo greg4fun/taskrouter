@@ -1,0 +1,5 @@
+# atomize — machine-local state, not worth sharing
+sessions/
+staging/
+runs/
+chat.json
